@@ -1,0 +1,6 @@
+.claude/
+.superpowers/
+*.png
+*.jpg
+*.jpeg
+!salesman.png
